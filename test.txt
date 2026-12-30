@@ -1,0 +1,5 @@
+Hello from the server!
+
+This is a safe text download.
+Stage: 2
+Status: Successful
